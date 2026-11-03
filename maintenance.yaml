@@ -3,8 +3,11 @@ common: &common
   tz: CET
   startDate: 2026-11-04T19:00:01 # sec 1 is a dirty trick to invalidate the localStorage agreement
   durationMinutes: 30
+  # Set it to true if you expect a complete interruption of service during the maintenance
   completeInterruption: true
 
 anct: *common
+
 dinum: *common
+
 preprod: *common
