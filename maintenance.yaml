@@ -10,10 +10,4 @@ anct: *common
 
 dinum: *common
 
-preprod:
-  # CEST = heure d'été (+0200), CET = heure d'hiver (+0100).
-  tz: CET
-  startDate: 2026-12-02T19:00:01 # sec 1 is a dirty trick to invalidate the localStorage agreement
-  durationMinutes: 35
-  # Set it to true if you expect a complete interruption of service during the maintenance
-  completeInterruption: false
+preprod: *common
